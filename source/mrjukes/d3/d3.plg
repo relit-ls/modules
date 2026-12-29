@@ -1,0 +1,82 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: hook - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP8005.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "HOOK_EXPORTS" /Fp"Release/hook.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\temp\d3\hook\hook.c"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP8005.TMP" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib /nologo /dll /incremental:no /pdb:"Release/hook.pdb" /machine:I386 /nodefaultlib /out:"Release/hook.dll" /implib:"Release/hook.lib"  .\Release\hook.obj "
+<h3>Output Window</h3>
+Compiling...
+hook.c
+Linking...
+   Creating library Release/hook.lib and object Release/hook.exp
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP8080.BAT" with contents
+[
+@echo off
+copy Release\hook.dll h:\d3\hook.dll
+]
+Creating command line "C:\WINDOWS.95\TEMP\RSP8080.BAT"
+Copying Dll...
+        1 file(s) copied
+<h3>
+--------------------Configuration: command - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP80E1.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "COMMAND_EXPORTS" /Fp"Release/command.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\temp\d3\command\command.c"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP80E1.TMP" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib shell32.lib /nologo /dll /incremental:no /pdb:"Release/command.pdb" /machine:I386 /nodefaultlib /out:"Release/command.dll" /implib:"Release/command.lib"  .\Release\command.obj "
+<h3>Output Window</h3>
+Compiling...
+command.c
+Linking...
+   Creating library Release/command.lib and object Release/command.exp
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP8110.BAT" with contents
+[
+@echo off
+copy Release\command.dll h:\d3\command.dll
+]
+Creating command line "C:\WINDOWS.95\TEMP\RSP8110.BAT"
+Copying Dll...
+        1 file(s) copied
+<h3>
+--------------------Configuration: D3 - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP8114.TMP" with contents
+[
+/nologo /ML /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Release/D3.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\temp\d3\D3.cpp"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP8114.TMP" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP8115.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib comdlg32.lib advapi32.lib shell32.lib ddraw.lib d3drm.lib winmm.lib /nologo /subsystem:windows /incremental:no /pdb:"Release/D3.pdb" /machine:I386 /nodefaultlib /out:"h:\d3\D3.exe" 
+.\Release\D3.obj
+.\hook\Release\hook.lib
+.\command\Release\command.lib
+]
+Creating command line "link.exe @C:\WINDOWS.95\TEMP\RSP8115.TMP"
+<h3>Output Window</h3>
+Compiling...
+D3.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+D3.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

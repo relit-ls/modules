@@ -1,0 +1,42 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: LSNotes - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP4F.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "LSNOTES_EXPORTS" /Fp"Release/LSNotes.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\dev\lsnotes\lsnotes.c"
+]
+Creating command line "cl.exe @C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP4F.tmp" 
+Creating temporary file "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP50.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib advapi32.lib lsapi.lib comdlg32.lib /nologo /dll /incremental:no /pdb:"Release/LSNotes.pdb" /machine:I386 /nodefaultlib /out:"Release/LSNotes.dll" /implib:"Release/LSNotes.lib" 
+.\Release\lsnotes.obj
+.\Release\LSNotes.res
+]
+Creating command line "link.exe @C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP50.tmp"
+<h3>Output Window</h3>
+Compiling...
+lsnotes.c
+Linking...
+   Creating library Release/LSNotes.lib and object Release/LSNotes.exp
+Creating temporary file "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP54.bat" with contents
+[
+@echo off
+copy release\lsnotes.dll c:\litestep\lsnotes.dll
+]
+Creating command line "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP54.bat"
+Copying module...
+        1 file(s) copied.
+
+
+
+<h3>Results</h3>
+LSNotes.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

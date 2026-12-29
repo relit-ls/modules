@@ -1,0 +1,35 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: bebopd - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x409 /fo"Debug/bebopd.res" /i "\dev\Bebop" /d "_DEBUG" "H:\dev\Bebop\bebopd.rc"" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP90A1.TMP" with contents
+[
+/nologo /MLd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Debug/bebopd.pch" /YX /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"H:\dev\Bebop\bebopd\bebopd.cpp"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP90A1.TMP" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP90A2.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib ws2_32.lib comctl32.lib /nologo /subsystem:windows /incremental:yes /pdb:"Debug/bebopd.pdb" /debug /machine:I386 /nodefaultlib /out:"Debug/bebopd.exe" /pdbtype:sept 
+.\Debug\bebopd.obj
+.\Debug\bebopd.res
+]
+Creating command line "link.exe @C:\WINDOWS.95\TEMP\RSP90A2.TMP"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+bebopd.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+bebopd.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

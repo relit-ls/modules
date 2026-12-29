@@ -1,0 +1,27 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: x10 - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP153.tmp" with contents
+[
+/nologo /MTd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "X10_EXPORTS" /Fp"Debug/x10.pch" /YX /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"C:\dev\x10\x10.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSP153.tmp" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib lsapi.lib /nologo /dll /incremental:yes /pdb:"Debug/x10.pdb" /debug /machine:I386 /nodefaultlib /out:"c:\litestep\themes\turtle soup ii\x10.dll" /implib:"Debug/x10.lib" /pdbtype:sept  .\Debug\x10.obj "
+<h3>Output Window</h3>
+Compiling...
+x10.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+x10.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

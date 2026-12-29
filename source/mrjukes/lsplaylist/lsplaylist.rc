@@ -1,0 +1,451 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PLAYLIST DIALOGEX 0, 0, 396, 145
+STYLE DS_CENTER | WS_POPUP | WS_CLIPCHILDREN
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_COMBO,7,7,105,86,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "List1",IDC_SOME_TRACKS,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_SORTASCENDING | 
+                    LVS_NOCOLUMNHEADER | NOT WS_VISIBLE | WS_BORDER | 
+                    WS_TABSTOP,31,25,157,97,WS_EX_ACCEPTFILES
+    CONTROL         "List1",IDC_ALL_TRACKS,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_SORTASCENDING | 
+                    LVS_NOCOLUMNHEADER | WS_BORDER | WS_TABSTOP,208,25,181,
+                    113,WS_EX_ACCEPTFILES
+    CONTROL         "Progress1",IDC_PROGRESS,"msctls_progress32",
+                    PBS_VERTICAL | PBS_SMOOTH,7,25,21,97
+END
+
+IDD_NEWTRACKLIST DIALOGEX 0, 0, 200, 100
+STYLE DS_SETFOREGROUND | DS_CENTER | WS_POPUP | WS_CLIPSIBLINGS | 
+    WS_CLIPCHILDREN
+EXSTYLE WS_EX_TOOLWINDOW
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_NEW_TRACKS,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_SORTASCENDING | 
+                    LVS_AUTOARRANGE | LVS_NOCOLUMNHEADER | WS_BORDER | 
+                    WS_TABSTOP,7,7,186,86,WS_EX_ACCEPTFILES
+END
+
+IDD_NEWLIST DIALOG DISCARDABLE  0, 0, 186, 46
+STYLE DS_SYSMODAL | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | 
+    WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION
+CAPTION "LSPlaylist - New Playlist"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_EDIT,54,7,125,14,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,77,25,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,25,50,14
+    LTEXT           "Playlist Name:",IDC_STATIC,7,10,45,8
+END
+
+IDD_EDITTRACKLIST DIALOG DISCARDABLE  0, 0, 200, 100
+STYLE DS_SYSMODAL | DS_SETFOREGROUND | DS_CENTER | WS_POPUP | 
+    WS_CLIPSIBLINGS | WS_CLIPCHILDREN
+FONT 8, "MS Sans Serif"
+BEGIN
+END
+
+IDD_WATCHDIRECTORY DIALOG DISCARDABLE  0, 0, 186, 46
+STYLE DS_SYSMODAL | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | 
+    WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_CAPTION
+CAPTION "LSPlaylist - MP3 Directory"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_EDIT,54,7,125,14,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,77,25,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,25,50,14
+    LTEXT           "Directory:",IDC_STATIC,7,10,31,8
+END
+
+IDD_HOTKEYS DIALOGEX 0, 0, 137, 172
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | WS_CLIPSIBLINGS | 
+    WS_CLIPCHILDREN | WS_CAPTION
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "Playback Hotkeys"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,59,151,31,14
+    PUSHBUTTON      "Cancel",IDCANCEL,99,151,31,14
+    LTEXT           "Play:",IDC_STATIC,7,9,16,8
+    COMBOBOX        IDC_MOD_PLAY,42,7,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_PLAY,97,7,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Pause:",IDC_STATIC,7,25,23,8
+    COMBOBOX        IDC_MOD_PAUSE,42,23,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_PAUSE,97,23,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Next:",IDC_STATIC,7,57,18,8
+    COMBOBOX        IDC_MOD_NEXT,42,55,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_NEXT,97,55,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Stop:",IDC_STATIC,7,41,18,8
+    COMBOBOX        IDC_MOD_STOP,42,39,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_STOP,97,39,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Previous:",IDC_STATIC,7,73,30,8
+    COMBOBOX        IDC_MOD_PREV,42,71,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_PREV,97,71,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Forward:",IDC_STATIC,7,89,28,8
+    COMBOBOX        IDC_MOD_FWD,42,87,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_FWD,97,87,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Back:",IDC_STATIC,7,105,20,8
+    COMBOBOX        IDC_MOD_BACK,42,103,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_BACK,97,103,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Show:",IDC_STATIC,7,121,21,8
+    COMBOBOX        IDC_MOD_SHOW,42,119,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_SHOW,97,119,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Hide:",IDC_STATIC,7,137,18,8
+    COMBOBOX        IDC_MOD_HIDE,42,135,48,49,CBS_DROPDOWNLIST | 
+                    CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_KEY_HIDE,97,135,33,44,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_PROPS_MJBUTTON DIALOGEX 0, 0, 186, 151
+STYLE DS_SYSMODAL | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | 
+    WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "Button Properties"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_MJBUTTON_X,20,17,27,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_MJBUTTON_Y,20,33,27,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_MJBUTTON_W,83,17,27,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_MJBUTTON_H,83,33,27,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_MJBUTTON_IMG_NORMAL,48,70,106,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_MJBUTTON_IMG_NORMAL_BROWSE,160,71,14,12
+    EDITTEXT        IDC_MJBUTTON_IMG_OVER,48,86,106,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_MJBUTTON_IMG_OVER_BROWSE,160,87,14,12
+    EDITTEXT        IDC_MJBUTTON_IMG_CLICKED,48,102,106,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_MJBUTTON_IMG_CLICKED_BROWSE,160,103,14,12
+    DEFPUSHBUTTON   "OK",IDOK,75,129,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,129,50,14
+    LTEXT           "X:",IDC_STATIC,11,20,8,8
+    LTEXT           "Y:",IDC_STATIC,11,36,8,8
+    LTEXT           "Width:",IDC_STATIC,57,20,22,8
+    LTEXT           "Height:",IDC_STATIC,57,36,24,8
+    LTEXT           "Normal:",IDC_STATIC,11,73,24,8
+    LTEXT           "Over:",IDC_STATIC,11,89,24,8
+    LTEXT           "Clicked:",IDC_STATIC,11,105,24,8
+    GROUPBOX        "Dimensions",IDC_STATIC,7,7,108,48
+    GROUPBOX        "Images",IDC_STATIC,7,60,172,62
+END
+
+IDD_EQUALIZER DIALOGEX 0, 0, 186, 94
+STYLE DS_CENTER | WS_POPUP | WS_CLIPSIBLINGS | WS_CLIPCHILDREN
+EXSTYLE WS_EX_TOOLWINDOW
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Progress1",IDC_EQ1,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,7,7,17,80
+    CONTROL         "Progress1",IDC_EQ2,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,29,7,17,80
+    CONTROL         "Progress1",IDC_EQ3,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,51,7,17,80
+    CONTROL         "Progress1",IDC_EQ4,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,73,7,17,80
+    CONTROL         "Progress1",IDC_EQ5,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,95,7,17,80
+    CONTROL         "Progress1",IDC_EQ6,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,117,7,17,80
+    CONTROL         "Progress1",IDC_EQ7,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,139,7,17,80
+    CONTROL         "Progress1",IDC_EQ8,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,161,7,17,80
+    CONTROL         "Progress1",IDC_EQ9,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,0,0,17,80
+    CONTROL         "Progress1",IDC_EQ10,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,22,0,17,80
+    CONTROL         "Progress1",IDC_EQ11,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,44,0,17,80
+    CONTROL         "Progress1",IDC_EQ12,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,66,0,17,80
+    CONTROL         "Progress1",IDC_EQ13,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,88,0,17,80
+    CONTROL         "Progress1",IDC_EQ14,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,110,0,17,80
+    CONTROL         "Progress1",IDC_EQ15,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,132,0,17,80
+    CONTROL         "Progress1",IDC_EQ16,"msctls_progress32",PBS_VERTICAL | 
+                    PBS_SMOOTH,154,0,17,80
+END
+
+IDD_SKIN_BROWSER DIALOGEX 0, 0, 186, 95
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | WS_CLIPSIBLINGS | 
+    WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOOLWINDOW
+CAPTION "Playback Skin Browser"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,74,74,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,74,50,14
+    CONTROL         "List1",IDC_SKIN_LIST,"SysListView32",LVS_LIST | 
+                    LVS_SINGLESEL | LVS_SORTASCENDING | WS_BORDER | 
+                    WS_TABSTOP,7,7,172,62
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_PLAYLIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 389
+        VERTGUIDE, 188
+        VERTGUIDE, 198
+        VERTGUIDE, 208
+        VERTGUIDE, 247
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 138
+        HORZGUIDE, 25
+        HORZGUIDE, 122
+    END
+
+    IDD_NEWTRACKLIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 193
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 93
+    END
+
+    IDD_NEWLIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 39
+    END
+
+    IDD_EDITTRACKLIST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 193
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 93
+    END
+
+    IDD_WATCHDIRECTORY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 39
+    END
+
+    IDD_HOTKEYS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 130
+        VERTGUIDE, 42
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 165
+    END
+
+    IDD_PROPS_MJBUTTON, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        VERTGUIDE, 11
+        VERTGUIDE, 110
+        VERTGUIDE, 115
+        VERTGUIDE, 120
+        VERTGUIDE, 125
+        VERTGUIDE, 154
+        VERTGUIDE, 160
+        VERTGUIDE, 174
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 144
+        HORZGUIDE, 55
+    END
+
+    IDD_EQUALIZER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 87
+    END
+
+    IDD_SKIN_BROWSER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_HOTKEYS DLGINIT
+BEGIN
+    IDC_MOD_PLAY, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_PLAY, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_PLAY, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_PLAY, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_PAUSE, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_PAUSE, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_PAUSE, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_PAUSE, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_NEXT, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_NEXT, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_NEXT, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_NEXT, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_STOP, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_STOP, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_STOP, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_STOP, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_PREV, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_PREV, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_PREV, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_PREV, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_FWD, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_FWD, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_FWD, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_FWD, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_BACK, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_BACK, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_BACK, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_BACK, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_SHOW, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_SHOW, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_SHOW, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_SHOW, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    IDC_MOD_HIDE, 0x403, 4, 0
+0x6957, 0x006e, 
+    IDC_MOD_HIDE, 0x403, 5, 0
+0x7443, 0x6c72, "\000" 
+    IDC_MOD_HIDE, 0x403, 4, 0
+0x6c41, 0x0074, 
+    IDC_MOD_HIDE, 0x403, 9, 0
+0x7443, 0x6c72, 0x412b, 0x746c, "\000" 
+    0
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,33 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: LiteSpeak - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP3344.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "LITESPEAK_EXPORTS" /Fp"Release/LiteSpeak.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\temp\litespeak\LiteSpeak.cpp"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP3344.TMP" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP3345.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib ole32.lib uuid.lib spchwrap.lib libc.lib msvcrt.lib h:\litestep\lsapi.lib /nologo /dll /incremental:no /pdb:"Release/LiteSpeak.pdb" /machine:I386 /nodefaultlib /out:"h:\litestep\LiteSpeak.dll" /implib:"Release/LiteSpeak.lib" 
+.\Release\LiteSpeak.obj
+]
+Creating command line "link.exe @C:\WINDOWS.95\TEMP\RSP3345.TMP"
+<h3>Output Window</h3>
+Compiling...
+LiteSpeak.cpp
+Linking...
+   Creating library Release/LiteSpeak.lib and object Release/LiteSpeak.exp
+
+
+
+<h3>Results</h3>
+LiteSpeak.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

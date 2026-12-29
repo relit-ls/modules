@@ -1,0 +1,32 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: LiteScript - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSPE5.tmp" with contents
+[
+/nologo /MTd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "LITESCRIPT_EXPORTS" /Fp"Debug/LiteScript.pch" /YX /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"C:\dev\LiteScript\LiteScript.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSPE5.tmp" 
+Creating temporary file "C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSPE6.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib lsapi.lib /nologo /dll /incremental:yes /pdb:"Debug/LiteScript.pdb" /debug /machine:I386 /nodefaultlib /out:"c:\litestep\morph\mods\LiteScript.dll" /implib:"Debug/LiteScript.lib" /pdbtype:sept 
+.\Debug\LiteScript.obj
+]
+Creating command line "link.exe @C:\DOCUME~1\MrJukes\LOCALS~1\Temp\RSPE6.tmp"
+<h3>Output Window</h3>
+Compiling...
+LiteScript.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+LiteScript.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

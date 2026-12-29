@@ -1,0 +1,125 @@
+//{{NO_DEPENDENCIES}}
+// Microsoft Developer Studio generated include file.
+// Used by LSWeather.rc
+//
+#define IDC_APPLY                       3
+#define IDC_ADD_TO_FAVORITES            4
+#define IDC_EXPORT_THEME                5
+#define IDD_ZIP                         101
+#define IDD_CONFIG                      102
+#define IDD_REPORT                      105
+#define IDD_ADD_CONDITION               107
+#define IDD_ADD_FAVORITE                108
+#define IDD_HELP                        109
+#define IDD_ABOUT                       111
+#define IDC_EDIT1                       1000
+#define IDC_REPORT                      1000
+#define IDC_THEME_FILE                  1000
+#define IDC_ADD_CONDITION               1000
+#define IDC_HELPME                      1000
+#define IDC_ABOUT_TEXT                  1000
+#define IDC_ADD_BITMAP                  1001
+#define IDC_FAV_CITY                    1002
+#define IDC_ADD_REPLACE                 1002
+#define IDC_FAV_STATION                 1004
+#define IDC_USE_ZIPCODE                 1008
+#define IDC_USE_CITY_STATE              1009
+#define IDC_TIMER                       1010
+#define IDC_LOAD_THEME                  1011
+#define IDC_BITMAP_NEW                  1012
+#define IDC_DISPLAY_TEMPERATURE         1013
+#define IDC_TEMPERATURE_PRETEXT         1014
+#define IDC_TEMPERATURE_FORMAT          1014
+#define IDC_TEMPERATURE_X               1015
+#define IDC_TEMPERATURE_Y               1016
+#define IDC_DISPLAY_PRESSURE            1017
+#define IDC_PRESSURE_PRETEXT            1018
+#define IDC_PRESSURE_FORMAT             1018
+#define IDC_PRESSURE_X                  1019
+#define IDC_PRESSURE_Y                  1020
+#define IDC_DISPLAY_HUMIDITY            1021
+#define IDC_HUMIDITY_PRETEXT            1022
+#define IDC_HUMIDITY_FORMAT             1022
+#define IDC_HUMIDITY_X                  1023
+#define IDC_HUMIDITY_Y                  1024
+#define IDC_DISPLAY_DEWPOINT            1025
+#define IDC_DEWPOINT_PRETEXT            1026
+#define IDC_DEWPOINT_FORMAT             1026
+#define IDC_DEWPOINT_X                  1027
+#define IDC_DEWPOINT_Y                  1028
+#define IDC_DISPLAY_VISIBILITY          1029
+#define IDC_VISIBILITY_PRETEXT          1030
+#define IDC_VISIBILITY_FORMAT           1030
+#define IDC_VISIBILITY_X                1031
+#define IDC_VISIBILITY_Y                1032
+#define IDC_DISPLAY_WIND                1033
+#define IDC_WIND_PRETEXT                1034
+#define IDC_WIND_FORMAT                 1034
+#define IDC_WIND_X                      1035
+#define IDC_WIND_Y                      1036
+#define IDC_DISPLAY_SUNRISE             1037
+#define IDC_SUNRISE_PRETEXT             1038
+#define IDC_SUNRISE_FORMAT              1038
+#define IDC_SUNRISE_X                   1039
+#define IDC_SUNRISE_Y                   1040
+#define IDC_DISPLAY_SUNSET              1041
+#define IDC_SUNSET_PRETEXT              1042
+#define IDC_SUNSET_FORMAT               1042
+#define IDC_SUNSET_X                    1043
+#define IDC_SUNSET_Y                    1044
+#define IDC_DISPLAY_MOONRISE            1045
+#define IDC_MOONRISE_PRETEXT            1046
+#define IDC_MOONRISE_FORMAT             1046
+#define IDC_MOONRISE_X                  1047
+#define IDC_MOONRISE_Y                  1048
+#define IDC_DISPLAY_MOONSET             1049
+#define IDC_MOONSET_PRETEXT             1050
+#define IDC_MOONSET_FORMAT              1050
+#define IDC_MOONSET_X                   1051
+#define IDC_MOONSET_Y                   1052
+#define IDC_FONT                        1053
+#define IDC_FONT_SIZE                   1054
+#define IDC_FONT_NORMAL_R               1055
+#define IDC_FONT_NORMAL_G               1056
+#define IDC_FONT_NORMAL_B               1057
+#define IDC_FONT_CHECKING_R             1058
+#define IDC_FONT_CHECKING_G             1059
+#define IDC_FONT_CHECKING_B             1060
+#define IDC_CONDITIONS_SHOW_TEXT        1061
+#define IDC_CONDITIONS_PRETEXT          1062
+#define IDC_CONDITIONS_FORMAT           1062
+#define IDC_CONDITIONS_TEXT_X           1063
+#define IDC_CONDITIONS_TEXT_Y           1064
+#define IDC_CONDITIONS_SHOW_BMP         1065
+#define IDC_CONDITIONS_BMP_X            1066
+#define IDC_CONDITIONS_BMP_Y            1067
+#define IDC_CONDITIONS_BMP_HEIGHT       1068
+#define IDC_CONDITIONS_BMP_WIDTH        1069
+#define IDC_IMAGE_DIR                   1070
+#define IDC_BG_IMAGE                    1071
+#define IDC_BITMAP_REMOVE               1072
+#define IDC_CONDITION_LIST              1073
+#define IDC_USE_GLOBAL_STATION          1074
+#define IDC_ZIPCODE                     1075
+#define IDC_CITY                        1076
+#define IDC_STATE                       1077
+#define IDC_GLOBAL_STATION              1078
+#define IDC_FAV_NAME                    1078
+#define IDC_FAV_ZIP                     1079
+#define IDC_WINDOW_WIDTH                1079
+#define IDC_FAV_STATE                   1080
+#define IDC_WINDOW_HEIGHT               1080
+#define IDC_SAVE_THEME                  1080
+#define IDC_DOUBLE_CLICK                1084
+#define IDC_THEME_BROWSE                1086
+
+// Next default values for new objects
+// 
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        112
+#define _APS_NEXT_COMMAND_VALUE         40001
+#define _APS_NEXT_CONTROL_VALUE         1088
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif

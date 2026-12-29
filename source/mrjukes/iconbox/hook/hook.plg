@@ -1,0 +1,36 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: hook - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP4305.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "HOOK_EXPORTS" /Fp"Release/hook.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\temp\d3\hook\hook.c"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP4305.TMP" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib /nologo /dll /incremental:no /pdb:"Release/hook.pdb" /machine:I386 /nodefaultlib /out:"Release/hook.dll" /implib:"Release/hook.lib"  .\Release\hook.obj "
+<h3>Output Window</h3>
+Compiling...
+hook.c
+Linking...
+   Creating library Release/hook.lib and object Release/hook.exp
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP4352.BAT" with contents
+[
+@echo off
+copy Release\hook.dll h:\d3\hook.dll
+]
+Creating command line "C:\WINDOWS.95\TEMP\RSP4352.BAT"
+Copying Dll...
+        1 file(s) copied
+
+
+
+<h3>Results</h3>
+hook.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: SysWave - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSPD2F0.TMP" with contents
+[
+/nologo /ML /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Release/SysWave.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"H:\dev\SysWave\syswave.cpp"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSPD2F0.TMP" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSPD2F1.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /nologo /subsystem:windows /incremental:no /pdb:"Release/SysWave.pdb" /machine:I386 /out:"Release/SysWave.exe" 
+.\Release\syswave.obj
+]
+Creating command line "link.exe @C:\WINDOWS.95\TEMP\RSPD2F1.TMP"
+<h3>Output Window</h3>
+Compiling...
+syswave.cpp
+Linking...
+Creating temporary file "C:\WINDOWS.95\TEMP\RSPD304.BAT" with contents
+[
+@echo off
+copy Release\syswave.exe h:\litestep\syswave.exe
+]
+Creating command line "C:\WINDOWS.95\TEMP\RSPD304.BAT"
+Copying exe...
+        1 file(s) copied
+
+
+
+<h3>Results</h3>
+SysWave.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

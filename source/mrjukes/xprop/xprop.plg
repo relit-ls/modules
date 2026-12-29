@@ -1,0 +1,36 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: xprop - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\TEMP\RSPB0B4.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "XPROP_EXPORTS" /Fp"Release/xprop.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\litestep\dev\xprop\xprop.cpp"
+]
+Creating command line "cl.exe @C:\TEMP\RSPB0B4.tmp" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib lsapi.lib /nologo /dll /incremental:no /pdb:"Release/xprop.pdb" /machine:I386 /nodefaultlib /out:"Release/xprop.dll" /implib:"Release/xprop.lib"  .\Release\xprop.obj "
+<h3>Output Window</h3>
+Compiling...
+xprop.cpp
+Linking...
+   Creating library Release/xprop.lib and object Release/xprop.exp
+Creating temporary file "C:\TEMP\RSPB0B8.bat" with contents
+[
+@echo off
+copy release\xprop.dll c:\litestep\modules\xprop.dll
+]
+Creating command line "C:\TEMP\RSPB0B8.bat"
+Copying module...
+        1 file(s) copied.
+
+
+
+<h3>Results</h3>
+xprop.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

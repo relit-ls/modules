@@ -1,0 +1,41 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: DropBox - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSPA1C6.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "DROPBOX_EXPORTS" /Fp"Release/DropBox.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"H:\dev\dropbox\dropbox.c"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSPA1C6.TMP" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSPA1C7.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib shell32.lib H:\litestep\source\ls-b24\lsapi\release\lsapi.lib /nologo /dll /incremental:no /pdb:"Release/DropBox.pdb" /machine:I386 /nodefaultlib /out:"Release/DropBox.dll" /implib:"Release/DropBox.lib" 
+.\Release\dropbox.obj
+]
+Creating command line "link.exe @C:\WINDOWS.95\TEMP\RSPA1C7.TMP"
+<h3>Output Window</h3>
+Compiling...
+dropbox.c
+Linking...
+   Creating library Release/DropBox.lib and object Release/DropBox.exp
+Creating temporary file "C:\WINDOWS.95\TEMP\RSPA2B6.BAT" with contents
+[
+@echo off
+copy release\dropbox.dll h:\litestep
+]
+Creating command line "C:\WINDOWS.95\TEMP\RSPA2B6.BAT"
+Copying Module...
+        1 file(s) copied
+
+
+
+<h3>Results</h3>
+DropBox.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

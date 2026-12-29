@@ -1,0 +1,104 @@
+Microsoft Developer Studio Workspace File, Format Version 6.00
+# WARNING: DO NOT EDIT OR DELETE THIS WORKSPACE FILE!
+
+###############################################################################
+
+Project: "WinPanel"=.\WinPanel.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name wpvwm
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name wptasks
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name garbonzo
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name wpmenu
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name wpclock
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "garbonzo"=.\garbonzo\garbonzo.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Project: "wpclock"=.\wpclock\wpclock.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Project: "wpmenu"=.\wpmenu\wpmenu.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Project: "wptasks"=.\wptasks\wptasks.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Project: "wpvwm"=.\wpvwm\wpvwm.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Global:
+
+Package=<5>
+{{{
+}}}
+
+Package=<3>
+{{{
+}}}
+
+###############################################################################
+

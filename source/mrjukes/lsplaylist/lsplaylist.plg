@@ -1,0 +1,40 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: LSPlayList - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\TEMP\RSP1BC.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "LSPLAYLIST_EXPORTS" /Fp"Release/LSPlayList.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\Litestep\dev\lsplaylist\lsplaylist.cpp"
+]
+Creating command line "cl.exe @C:\TEMP\RSP1BC.tmp" 
+Creating temporary file "C:\TEMP\RSP1BD.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib comdlg32.lib d:\litestep\lsapi.lib xaudio.lib /nologo /dll /incremental:no /pdb:"Release/LSPlayList.pdb" /machine:I386 /nodefaultlib /out:"d:\playback\LSPlayList.dll" /implib:"Release/LSPlayList.lib" 
+.\Release\HotkeyDlg.obj
+.\Release\lsplayer.obj
+.\Release\lsplaylist.obj
+.\Release\MJButton.obj
+.\Release\MJProgress.obj
+.\Release\SkinBrowser.obj
+.\Release\XaudioPlayer.obj
+.\Release\LSPlayList.res
+]
+Creating command line "link.exe @C:\TEMP\RSP1BD.tmp"
+<h3>Output Window</h3>
+Compiling...
+lsplaylist.cpp
+Linking...
+   Creating library Release/LSPlayList.lib and object Release/LSPlayList.exp
+
+
+
+<h3>Results</h3>
+LSPlayList.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

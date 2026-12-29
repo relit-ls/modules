@@ -1,0 +1,28 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: LiteStroker - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\TEMP\RSP449.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "LITESTROKER_EXPORTS" /Fp"Release/LiteStroker.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\Litestep\dev\LiteStroker\LiteStroker.c"
+]
+Creating command line "cl.exe @C:\TEMP\RSP449.tmp" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib lsapi.lib /nologo /dll /incremental:no /pdb:"Release/LiteStroker.pdb" /machine:I386 /nodefaultlib /out:"c:\litestep\LiteStroker.dll" /implib:"Release/LiteStroker.lib"  .\Release\LiteStroker.obj "
+<h3>Output Window</h3>
+Compiling...
+LiteStroker.c
+Linking...
+   Creating library Release/LiteStroker.lib and object Release/LiteStroker.exp
+
+
+
+<h3>Results</h3>
+LiteStroker.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

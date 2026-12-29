@@ -1,0 +1,20 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: ModHork - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib d:\litestep\lsapi.lib /nologo /dll /incremental:no /pdb:"Release/ModHork.pdb" /machine:I386 /nodefaultlib /out:"Release/ModHork.dll" /implib:"Release/ModHork.lib"  .\Release\ModHork.obj "
+<h3>Output Window</h3>
+Linking...
+   Creating library Release/ModHork.lib and object Release/ModHork.exp
+
+
+
+<h3>Results</h3>
+ModHork.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

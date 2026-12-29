@@ -1,0 +1,36 @@
+// Microsoft Developer Studio generated Help ID include file.
+// Used by LSWeather.rc
+//
+#define HIDC_ADD_TO_FAVORITES           0x80660004    // IDD_CONFIG
+#define HIDC_BG_IMAGE                   0x8066042f    // IDD_CONFIG
+#define HIDC_BITMAP_NEW                 0x806603f4    // IDD_CONFIG
+#define HIDC_BITMAP_REMOVE              0x80660430    // IDD_CONFIG
+#define HIDC_CITY                       0x80660434    // IDD_CONFIG
+#define HIDC_CONDITIONS_BMP_HEIGHT      0x8066042c    // IDD_CONFIG
+#define HIDC_CONDITIONS_BMP_WIDTH       0x8066042d    // IDD_CONFIG
+#define HIDC_CONDITIONS_BMP_X           0x8066042a    // IDD_CONFIG
+#define HIDC_CONDITIONS_BMP_Y           0x8066042b    // IDD_CONFIG
+#define HIDC_CONDITIONS_FORMAT          0x80660426    // IDD_CONFIG
+#define HIDC_CONDITIONS_SHOW_BMP        0x80660429    // IDD_CONFIG
+#define HIDC_CONDITIONS_SHOW_TEXT       0x80660425    // IDD_CONFIG
+#define HIDC_CONDITIONS_TEXT_X          0x80660427    // IDD_CONFIG
+#define HIDC_CONDITIONS_TEXT_Y          0x80660428    // IDD_CONFIG
+#define HIDC_CONDITION_LIST             0x80660431    // IDD_CONFIG
+#define HIDC_FONT                       0x8066041d    // IDD_CONFIG
+#define HIDC_FONT_CHECKING_B            0x80660424    // IDD_CONFIG
+#define HIDC_FONT_CHECKING_G            0x80660423    // IDD_CONFIG
+#define HIDC_FONT_CHECKING_R            0x80660422    // IDD_CONFIG
+#define HIDC_FONT_NORMAL_B              0x80660421    // IDD_CONFIG
+#define HIDC_FONT_NORMAL_G              0x80660420    // IDD_CONFIG
+#define HIDC_FONT_NORMAL_R              0x8066041f    // IDD_CONFIG
+#define HIDC_FONT_SIZE                  0x8066041e    // IDD_CONFIG
+#define HIDC_GLOBAL_STATION             0x80660436    // IDD_CONFIG
+#define HIDC_IMAGE_DIR                  0x8066042e    // IDD_CONFIG
+#define HIDC_LOAD_THEME                 0x806603f3    // IDD_CONFIG
+#define HIDC_STATE                      0x80660435    // IDD_CONFIG
+#define HIDC_THEME_FILE                 0x806603e8    // IDD_CONFIG
+#define HIDC_TIMER                      0x806603f2    // IDD_CONFIG
+#define HIDC_USE_CITY_STATE             0x806603f1    // IDD_CONFIG
+#define HIDC_USE_GLOBAL_STATION         0x80660432    // IDD_CONFIG
+#define HIDC_USE_ZIPCODE                0x806603f0    // IDD_CONFIG
+#define HIDC_ZIPCODE                    0x80660433    // IDD_CONFIG

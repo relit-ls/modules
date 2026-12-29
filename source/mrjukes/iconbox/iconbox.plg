@@ -1,0 +1,34 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: IconBox - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP3063.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "ICONBOX_EXPORTS" /Fp"Release/IconBox.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"H:\dev\iconbox\IconBox.c"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP3063.TMP" 
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP3064.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib libc.lib comctl32.lib h:\litestep\lsapi.lib /nologo /dll /incremental:no /pdb:"Release/IconBox.pdb" /machine:I386 /nodefaultlib /out:"h:\litestep\modules\IconBox.dll" /implib:"Release/IconBox.lib" 
+.\Release\IconBox.obj
+.\hook\Release\hook.lib
+]
+Creating command line "link.exe @C:\WINDOWS.95\TEMP\RSP3064.TMP"
+<h3>Output Window</h3>
+Compiling...
+IconBox.c
+Linking...
+   Creating library Release/IconBox.lib and object Release/IconBox.exp
+
+
+
+<h3>Results</h3>
+IconBox.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

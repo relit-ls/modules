@@ -1,0 +1,28 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: wpclock - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\WINDOWS.95\TEMP\RSP8070.TMP" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /D "_USRDLL" /D "WPCLOCK_EXPORTS" /Fp"Release/wpclock.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\temp\winpanel\wpclock\wpclock.c"
+]
+Creating command line "cl.exe @C:\WINDOWS.95\TEMP\RSP8070.TMP" 
+Creating command line "link.exe kernel32.lib user32.lib gdi32.lib libc.lib /nologo /dll /incremental:no /pdb:"Release/wpclock.pdb" /machine:I386 /nodefaultlib /out:"Release/wpclock.dll" /implib:"Release/wpclock.lib"  .\Release\wpclock.obj "
+<h3>Output Window</h3>
+Compiling...
+wpclock.c
+Linking...
+   Creating library Release/wpclock.lib and object Release/wpclock.exp
+
+
+
+<h3>Results</h3>
+wpclock.dll - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

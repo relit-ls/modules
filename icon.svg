@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<clipPath id="card"><path d="M87.04 0H168.96Q256 0 256 87.04V168.96Q256 256 168.96 256H87.04Q0 256 0 168.96V87.04Q0 0 87.04 0Z"/></clipPath>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="19.712"/></filter><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.072"/></filter>
+<g clip-path="url(#card)" fill="none">
+<path fill="#0d0916" d="M0 0H256V256H0Z"/>
+<path stroke="#b01e6e" stroke-width="56.32" filter="url(#glow)" d="M87.04 0H168.96Q256 0 256 87.04V168.96Q256 256 168.96 256H87.04Q0 256 0 168.96V87.04Q0 0 87.04 0Z"/>
+<path stroke="#ff86c8" stroke-width="7.68" filter="url(#soft)" d="M87.04 0H168.96Q256 0 256 87.04V168.96Q256 256 168.96 256H87.04Q0 256 0 168.96V87.04Q0 0 87.04 0Z"/>
+</g>
+<g fill="#ffb3dc"><circle cx="92" cy="56" r="14.5"/><circle cx="164" cy="56" r="14.5"/><circle cx="56" cy="92" r="14.5"/><circle cx="92" cy="92" r="14.5"/><circle cx="128" cy="92" r="14.5"/><circle cx="164" cy="92" r="14.5"/><circle cx="200" cy="92" r="14.5"/><circle cx="92" cy="128" r="14.5"/><circle cx="164" cy="128" r="14.5"/><circle cx="56" cy="164" r="14.5"/><circle cx="92" cy="164" r="14.5"/><circle cx="128" cy="164" r="14.5"/><circle cx="164" cy="164" r="14.5"/><circle cx="200" cy="164" r="14.5"/><circle cx="92" cy="200" r="14.5"/><circle cx="164" cy="200" r="14.5"/></g>
+</svg>
