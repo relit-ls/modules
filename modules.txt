@@ -704,6 +704,7 @@ systray.dll systray-1.0
 56856f86 29696 lssliderfoo-1.84
 569f5492 58368 icqmod
 56a12060 24576 grdamp-0.98
+56c05921 329728 netloadmodule-2.6.0
 56cccb61 156672 ntask-0.7
 56fc6838 37376 layercut-1.3
 572026e1 325632 nwallpaper-0.7.0.1
@@ -934,7 +935,6 @@ systray.dll systray-1.0
 75e9ef86 97280 menu-0.8
 76067389 49664 grdtransparent-1.1_beta_1
 760dc9a3 33792 systray2-1.90
-76134a23 317952 netloadmodule-2.6.0
 76715249 13312 jdesk-0.73
 768b5074 9216 geekamp-2.0
 76b87093 7680 lswallpaper-1.1
