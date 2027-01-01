@@ -65,6 +65,7 @@ easycut.dll easycuts-2.6
 lssureshot.dll lssureshot-1.2b
 geekfunk.dll geekfunk-1.0
 bangs.dll bangs-wshadow
+bd97bfb1 341504 xlabel-3.6.2.1
 showdesk.dll showdesk-0.1
 midpop.dll midpop-1.5
 rabidvwm.dll rabidvwm-1.1.1
