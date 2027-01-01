@@ -578,6 +578,7 @@ systray.dll systray-1.0
 4459a7d8 451072 npopup-0.7.0.1
 44a7d0e8 22528 mzscript-0.9_beta-8
 44f3c19a 23552 bbvwm-1.3.6-pls
+4510c7a5 297984 netloadmodule-2.6.0
 453bc09e 32256 clickonic-1.1.5-pre
 461f5c60 40960 syscolor-1.1
 46218ce2 56320 nexdeskicon-0.1.3
@@ -704,7 +705,6 @@ systray.dll systray-1.0
 56856f86 29696 lssliderfoo-1.84
 569f5492 58368 icqmod
 56a12060 24576 grdamp-0.98
-56c05921 329728 netloadmodule-2.6.0
 56cccb61 156672 ntask-0.7
 56fc6838 37376 layercut-1.3
 572026e1 325632 nwallpaper-0.7.0.1
@@ -835,7 +835,6 @@ systray.dll systray-1.0
 679975ca 16384 textedit-2.3l
 67cc0885 118784 lsplaylist-20000620
 67cca8cd 14336 xtasks-alpha_3
-67da71a0 297472 icondesk-0.69
 67e25a7a 186880 xlabel-4.0.8b
 67e82ceb 4096 switch-1.0
 67f308e2 342016 xlabel-3.6.1
@@ -895,7 +894,6 @@ systray.dll systray-1.0
 7094c9c7 77312 lsping
 70bd4d78 12288 geekamp-1.9.65
 70f7321f 66048 rabidvwm-1.2.0
-711af113 36864 cn2time-v090
 711fcab0 24576 qcdamp-1.1
 71556c64 27648 tasks-0.84
 7191ff65 11264 earshot-0.1
@@ -1434,6 +1432,7 @@ be4e3020 36352 itunescontrol-0.2
 be553903 28160 lsbox-2.1
 be6129a4 131072 rainmeter-0.5
 be6fa6db 200762 xmouse
+be7a0df5 289280 icondesk-0.69
 bea2f6a1 458240 lslive-2.0.0.2-alpha
 beae3ab2 9728 repop-0.1
 bec904cb 132608 xpopup-0.9.5
@@ -1796,6 +1795,7 @@ ee094540 18432 mzscript-0.8l
 ee114b66 17408 shortcut2-syl-r2
 ee1eadc1 49152 lsbox-3.1-preview
 ee230152 34816 wharf-2.0
+ee296222 16384 decor-0.1
 ee475503 118272 albumart-1.3_2
 ee54fc99 27136 lsstart-3.0
 ee763fea 409600 rainlendar-0.20-rc3
