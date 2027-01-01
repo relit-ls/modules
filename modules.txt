@@ -301,6 +301,7 @@ systray.dll systray-1.0
 1ee2b434 12800 lablenoid-1.0
 1f1abbd8 109568 xtaskbar-1.0.3
 1f38291e 31744 tasks-0.89
+1f7a6461 6144 systemevents-0.3
 1fa44c09 109568 xtaskbar-1.0.6
 1facbc59 7168 modulebox-0.30
 1fad4cb3 245248 xstatsgraph-0.8_2
