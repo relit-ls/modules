@@ -65,7 +65,6 @@ easycut.dll easycuts-2.6
 lssureshot.dll lssureshot-1.2b
 geekfunk.dll geekfunk-1.0
 bangs.dll bangs-wshadow
-bd97bfb1 341504 xlabel-3.6.2.1
 showdesk.dll showdesk-0.1
 midpop.dll midpop-1.5
 rabidvwm.dll rabidvwm-1.1.1
@@ -1421,6 +1420,7 @@ bd006a2f 45056 lsblur-0.3
 bd4f3259 405504 rainlendar-0.20-rc2
 bd829ef0 50688 jamptoo-1.2
 bd866a0c 348160 rainlendar-0.19.1
+bd97bfb1 341504 xlabel-3.6.2.1
 bdacef0e 66048 tvolezy-1.0_2
 bdb2ef24 425984 rainlendar-0.21.1
 bdc356ab 260096 xlabel-4.0.1
