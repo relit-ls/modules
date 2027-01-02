@@ -800,6 +800,7 @@ systray.dll systray-1.0
 62f648fb 42496 taskbar3-0.300
 632d83dd 77824 xdesktop-1.5
 6338f064 7680 script-3.0-killarny-LS-24.5-lsmodule
+63394d02 13312 repop-0.1
 634933ef 38912 albumart-0.4_2
 6381c35c 221184 xlabel-2.9
 63dc7d80 107520 xtaskbar-1.0.1
@@ -1434,7 +1435,6 @@ be6129a4 131072 rainmeter-0.5
 be6fa6db 200762 xmouse
 be7a0df5 289280 icondesk-0.69
 bea2f6a1 458240 lslive-2.0.0.2-alpha
-beae3ab2 9728 repop-0.1
 bec904cb 132608 xpopup-0.9.5
 bf666bca 175104 xpopup-2.0.2
 bf876e55 40960 ckvwm-0.8b
