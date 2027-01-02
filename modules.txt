@@ -188,7 +188,6 @@ systray.dll systray-1.0
 0f6b1c0b 29184 gandharva-0.50.0.4
 0f82ec27 178176 xpopup-2.0.5
 0f92f277 209408 screenvwm-0.11
-0fae5722 15872 tabby-0.1
 0ffa9f0a 27136 geeknaddy-1.0
 107fb032 20480 lsdialer-0.2
 1083d5e9 53248 monitorinfo-1.0
@@ -862,6 +861,7 @@ systray.dll systray-1.0
 6b00ab89 27136 scrsaver-1.1a
 6b164606 67584 xstatsgraph-0.4_2
 6b2aba90 38912 backlite-19980904
+6b421cde 16384 tabby-0.1
 6b60fd82 155648 rainlendar-0.11
 6babe4c1 141824 xpopup-1.0.5
 6be43460 139264 rainlendar-0.10
